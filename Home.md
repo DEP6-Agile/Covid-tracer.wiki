@@ -10,7 +10,7 @@ example:
 ```
 git switch -c feat/1/webpack
 ```
-note: `feat/1/ part as to follow the convention. the last part (eg `webpack`) can be anything you like.
+note: `feat/1/` part as to follow the convention. the last part (eg `webpack`) can be anything you like.
 
 ### Closing issue and merging to main
 

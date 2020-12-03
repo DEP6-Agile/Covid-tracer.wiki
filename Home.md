@@ -18,9 +18,17 @@ note: `feat/1/` part as to follow the convention. the last part (eg `webpack`) c
 
 ### Closing issue and merging to main
 
-After finishing work on the branch
+After finishing work on the branch. Push the changes:
 ```
 git push --all
+```
+If it gives an error try:
+```
+git push origin feat/1/webpack
+```
+
+Then switch to `main` and merge the changes.
+```
 git switch main
 git merge --no-ff feat/1/webpack
 ```

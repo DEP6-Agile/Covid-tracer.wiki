@@ -1,6 +1,7 @@
 # Welcome to the Covid-tracer wiki!
 
 ## refer to brainstorm google sheet [here](https://docs.google.com/spreadsheets/d/1VyY2V36J99Ftp9uH5ORy02u4jjqt26vqc4UcjWo4nw0/edit#gid=0)
+## refer UI mockups [here](https://github.com/DEP6-Agile/Covid-tracer/wiki/UI-mockups)
 
 
 ## Guidelines to to contribute
